@@ -20,5 +20,7 @@ tags:
 - Digital Media
 featured: false
 
+url_pdf: 'https://www.unionstiftung.de/wp-content/uploads/2026/07/2026-07-01-Abschlussbericht-psst.pdf'
+
 # ISBN 9783982737843
 ---
